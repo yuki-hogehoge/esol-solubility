@@ -1,6 +1,8 @@
 rdkit
-pandas
 numpy
+pandas
 matplotlib
 statsmodels
 scikit-learn
+scipy
+jupyter
