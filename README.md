@@ -165,6 +165,5 @@ Google Colab で `notebooks/01_eda_day1.ipynb`(Day 1)、`notebooks/02_models_day
 
 ## 参考
 - Delaney, J. S. (2004). ESOL: Estimating Aqueous Solubility Directly from Molecular Structure. J. Chem. Inf. Comput. Sci. 44(3), 1000–1005. https://doi.org/10.1021/ci034243x
-- Wu et al. (2018). MoleculeNet: a benchmark for molecular machine learning. Chem. Sci. 9 (2): 513–530. https://doi.org/10.1039/c7sc02664a
-Article history
+- Wu et al. (2018). MoleculeNet: a benchmark for molecular machine learning. Chem. Sci. 9 (2): 513–530. https://doi.org/10.1039/c7sc02664a  
 - RDKit: https://www.rdkit.org/
